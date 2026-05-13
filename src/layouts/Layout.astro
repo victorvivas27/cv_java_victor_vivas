@@ -1,0 +1,201 @@
+---
+interface Props {
+  title: string;
+  url: string;
+}
+const { title, url } = Astro.props;
+import { basics } from "@cv";
+const { summary } = basics;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{title}</title>
+
+    <!-- SEO básico -->
+    <meta name="description" content={summary} />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/cv-02.svg" />
+    <meta name="generator" content={Astro.generator} />
+
+    <!-- Fuente principal (Inter) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Open Graph (para compartir en redes) -->
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={summary} />
+    <meta
+      property="og:image"
+      content="https://music-house-local.s3.us-east-1.amazonaws.com/victor-04.png"
+    />
+    <meta property="og:url" content={url} />
+    <meta property="og:type" content="website" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={summary} />
+    <meta
+      name="twitter:image"
+      content="https://music-house-local.s3.us-east-1.amazonaws.com/victor-04.png"
+    />
+  </head>
+
+  <body>
+    <slot />
+  </body>
+</html>
+
+<style is:global>
+  /* ===============================
+     🎨 CONFIGURACIÓN GLOBAL
+     =============================== */
+  html {
+    background-color: #ffffff;
+    letter-spacing: -0.015rem;
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto,
+      sans-serif;
+    color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    font-size: 0.95rem;
+    background: #fff;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  a {
+    color: #2563eb;
+    text-decoration: none;
+    transition: color 0.2s ease-in-out;
+  }
+  a:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+  }
+
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  figure {
+    margin: 0;
+    padding: 0;
+  }
+
+  /* ===============================
+     🧩 TITULOS Y TEXTOS
+     =============================== */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    margin: 0;
+    line-height: 1.25;
+    color: #1e293b;
+    font-weight: 600;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+    color: #0f172a;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+    color: #2563eb;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 0.25rem;
+    margin-bottom: 0.75rem;
+  }
+
+  h3 {
+    font-size: 1rem;
+    color: #334155;
+  }
+
+  p {
+    font-size: 0.9rem;
+    color: #000000;
+    line-height: 1.5;
+    margin: 0 0 0.5rem 0;
+    overflow-wrap: break-word;
+  }
+
+  /* ===============================
+     📱 RESPONSIVE
+     =============================== */
+  @media (max-width: 768px) {
+    html {
+      font-size: 15px;
+    }
+    h1 {
+      font-size: 1.4rem;
+    }
+    h2 {
+      font-size: 1.1rem;
+    }
+    h3 {
+      font-size: 0.95rem;
+    }
+  }
+
+  /* ===============================
+     🖨️ MODO IMPRESIÓN
+     =============================== */
+  @media print {
+    body {
+      margin-top: 1cm;
+      margin-bottom: 1cm;
+      color: #000;
+      background: #fff;
+    }
+
+    .no-print {
+      display: none !important;
+    }
+
+    #print {
+      display: block !important;
+    }
+
+    article,
+    section {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    astro-dev-toolbar {
+      display: none !important;
+    }
+
+    h2 {
+      color: #000 !important;
+      border-bottom: 1px solid #ccc !important;
+    }
+
+    a {
+      color: #000 !important;
+      text-decoration: none;
+    }
+  }
+</style>

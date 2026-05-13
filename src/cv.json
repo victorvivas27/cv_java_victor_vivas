@@ -1,0 +1,189 @@
+{
+  "basics": {
+    "name": "Victor Javier Vivas",
+    "surname": "Java Backend Developer",
+    "label": "Spring Boot | Thymeleaf | MySQL/PostgreSQL | Docker | CI/CD | JUnit | Postman",
+    "image": "/victor-04.png",
+    "email": "victorjaviervivas@gmail.com",
+    "phone": "+56986348085",
+    "url": "",
+   "summary": "Desarrollador Java con experiencia en desarrollo backend y pruebas automatizadas. Autodidacta, adaptable y con mentalidad de mejora continua. He trabajado en proyectos utilizando Java, Spring Boot, Thymeleaf, MySQL, PostgreSQL y Docker. Implemento CI/CD con GitHub Actions y pruebas unitarias con JUnit. Me especializo en construir APIs REST robustas, optimizar procesos y desarrollar soluciones escalables bajo metodologías ágiles como Scrum. Apasionado por la calidad del software, el clean code y la mejora continua.",
+    "location": {
+      "address": "",
+      "postalCode": "7550000",
+      "city": "Region Metropolitana",
+      "countryCode": "CL",
+      "region": "Las Condes"
+    },
+    "nationality": {
+      "country": "Argentino",
+      "provincia": "Cordoba",
+      "localidad": "Rio Ceballos",
+      "countryCode": "AR"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "victorvivas27",
+        "url": "https://github.com/victorvivas27"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "Victor Javier Vivas",
+        "url": "https://www.linkedin.com/in/victor-javier-vivas-2923b21bb/"
+      },
+      {
+        "network": "CertificadoDigitalHouse",
+        "username": "Victor Javier Vivas",
+        "url": "https://myshop-victor.s3.us-east-1.amazonaws.com/Certificado_Digital_House_Professional_Developer.jpg"
+      },
+      {
+        "network": "CertificadoJupiDigital",
+        "username": "Victor Javier Vivas",
+        "url": "https://myshop-victor.s3.us-east-1.amazonaws.com/Certificado_Jupi-Digital_Data_Analyst.jpg"
+      },
+      {
+        "network": "CertificadoDesafioLatamTest",
+        "username": "Victor Javier Vivas",
+        "url": "https://myshop-victor.s3.us-east-1.amazonaws.com/certificado-de-participacion-nuevo-test-automation-enginner-21264(3).png"
+      },
+      {
+        "network": "CertificadoDesafioLatamSQL",
+        "username": "Victor Javier Vivas",
+        "url": "https://myshop-victor.s3.us-east-1.amazonaws.com/certificado-aprobacion-de-modulo-nuevo-sql-para-el-analisis-de-datos-g114-21264(3).png"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Globant Chile",
+      "position": "Pasantía como Test Automation Engineer",
+      "url": "",
+      "startDate": "2025-08-18",
+      "endDate": "2025-10-01",
+      "summary": "Pasantía en Globant Chile enfocada en la automatización de pruebas UI y API. Participé en dos proyectos principales donde definimos frameworks y herramientas para testing automatizado. Para UI implementé Playwright con Cucumber y Gherkin bajo el enfoque BDD (Behavior Driven Development). En las pruebas de API utilicé Bruno y Jest con SuperTest para validar endpoints REST. También asistí a charlas y mentorías sobre DevOps, QA, Data y Test Gamer, conociendo cómo la inteligencia artificial se integra en los procesos de calidad en Globant y cómo los profesionales junior se incorporan al ecosistema ágil."
+    },
+    {
+      "name": "Globant Chile",
+      "position": "Pasantía como Desarrollador Java",
+      "url": "",
+      "startDate": "2024-10-17",
+      "endDate": "2024-12-19",
+      "summary": "Pasantía en Globant Chile como Desarrollador Java dentro de equipos ágiles (Scrum). Desarrollé microservicios con Spring Boot y expuse APIs REST. Implementé pruebas unitarias con JUnit, control de seguridad con Spring Security y manejo de dependencias mediante Maven. Utilicé Git para control de versiones y participé en revisiones de código orientadas a buenas prácticas de clean code y calidad del software."
+    },
+    {
+      "name": "CNH Industrial",
+      "position": "Operario de Pintura en Cabina",
+      "url": "",
+      "startDate": "2012-10-01",
+      "endDate": "2020-02-01",
+      "summary": "Operario especializado en aplicación de pintura industrial para maquinaria agrícola y de construcción, siguiendo estándares de calidad World Class Manufacturing (WCM). Responsable del mantenimiento, calibración de equipos y control de calidad en el acabado final, asegurando durabilidad y uniformidad en los productos."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Desafío Latam",
+      "url": "https://desafiolatam.com/data-analytics/",
+      "area": "Data Analytics",
+      "studyType": "Bootcamp intensivo orientado al análisis de datos, SQL, Python, estadísticas e inteligencia artificial. Enfocado en la interpretación de datos, visualización y toma de decisiones basadas en métricas.",
+      "startDate": "2025-06-24",
+      "endDate": "",
+      "score": "",
+      "courses": [""]
+    },
+    {
+      "institution": "Desafío Latam",
+      "url": "https://desafiolatam.com/fundamentos-test-automation-engineer",
+      "area": "Test Automation Engineer",
+      "studyType": "Bootcamp intensivo centrado en la automatización de pruebas web, API y móviles, utilizando Playwright, Postman y Selenium. Incluye fundamentos de QA, BDD y CI/CD.",
+      "startDate": "2025-06-17",
+      "endDate": "2025-08-25",
+      "score": "",
+      "courses": [""]
+    },
+    {
+      "institution": "JupiDigital",
+      "url": "https://www.jupidigital.com/",
+      "area": "Data Analytics",
+      "studyType": "Programa orientado al análisis, limpieza e interpretación de datos mediante Power BI, Qlik Sense y SQL. Creación de dashboards y reportes visuales para soporte en la toma de decisiones empresariales.",
+      "startDate": "2024-07-21",
+      "endDate": "2024-12-13",
+      "score": "",
+      "courses": [""]
+    },
+    {
+      "institution": "DIGITAL HOUSE",
+      "url": "https://www.digitalhouse.com/productos/programacion/certified-tech-developer",
+      "area": "Certified Tech Developer",
+      "studyType": "Carrera co-creada por Digital House, Mercado Libre y Globant. Enfocada en fundamentos de programación, desarrollo full stack, bases de datos y metodologías ágiles.",
+      "startDate": "2022-10-01",
+      "endDate": "2024-09-01",
+      "score": "",
+      "courses": [""]
+    }
+  ],
+ "skills": [
+    {
+      "name": "Backend Development",
+      "level": "Intermediate",
+      "keywords": [
+        "Java",
+        "POO",
+        "Spring Boot",
+        "Thymeleaf",
+        "REST API",
+        "JUnit",
+        "Maven",
+        "Git"
+      ]
+    },
+    {
+      "name": "Database Management",
+      "level": "Intermediate",
+      "keywords": ["MySQL", "PostgreSQL", "SQL Queries", "JDBC"]
+    },
+    {
+      "name": "API Testing",
+      "level": "Beginner",
+      "keywords": ["Postman", "Bruno", "API Testing", "REST Client"]
+    },
+    {
+      "name": "DevOps & Tools",
+      "level": "Beginner",
+      "keywords": ["Docker", "CI/CD", "GitHub Actions", "Pipeline Automation"]
+    },
+    {
+      "name": "Security",
+      "level": "Beginner",
+      "keywords": ["Spring Security", "Authentication", "Authorization"]
+    },
+    {
+      "name": "Project Management",
+      "level": "Beginner",
+      "keywords": ["Jira", "Trello", "Metodologías Ágiles", "Scrum"]
+    },
+    {
+      "name": "Documentation",
+      "level": "Beginner",
+      "keywords": ["Swagger", "Markdown", "Readme"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Español",
+      "fluency": "Nativo"
+    },
+    {
+      "language": "Inglés",
+      "fluency": "Intermedio técnico (lectura y escritura)"
+    }
+  ],
+  "projects": [
+  ],
+  "keywordsATS": [
+    "Java", "Spring Boot", "Thymeleaf", "REST API", "JUnit", "Maven",
+    "MySQL", "PostgreSQL", "SQL", "Postman", "Bruno", "API Testing",
+    "Docker", "CI/CD", "GitHub Actions", "Git", "Spring Security",
+    "Jira", "Trello", "Scrum", "Node.js", "Clean Code", "Backend Developer"
+]
+}
